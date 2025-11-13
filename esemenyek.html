@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Események - Naptár</title>
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet">
+<script>if (localStorage.getItem('loggedIn') !== 'true') {
+      window.location.href = 'profil.html';
+    }
+</script>
+  <!-- Saját stílus -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Események</h1>
+    <nav>
+      <a href="index.html">Főoldal</a>
+      <a href="jegyzetek.html">Jegyzetek</a>
+      <a href="esemenyek.html">Események</a>
+      <a href="profil.html">Profil</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Naptár</h2>
+      <div id="calendar"></div>
+
+      <form id="eventForm" class="form inline">
+        <input id="eventTitle" type="text" placeholder="Esemény címe" required>
+        <input id="eventDate" type="date" required>
+        <button type="submit">Hozzáadás</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FullCalendar JS (Global) -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+
+  <!-- Saját script -->
+  <script src="js/calendar.js"></script>
+</body>
+</html>

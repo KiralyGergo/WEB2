@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jegyzetek - Egyetemi Jegyzetek</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>if (localStorage.getItem('loggedIn') !== 'true') {
+      window.location.href = 'profil.html';
+    }
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Jegyzetek</h1>
+    <nav>
+      <a href="index.html">Főoldal</a>
+      <a href="jegyzetek.html">Jegyzetek</a>
+      <a href="esemenyek.html">Események</a>
+      <a href="profil.html">Profil</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Új jegyzet feltöltése (tesztként linkként)</h2>
+      <form id="uploadForm" class="form">
+        <input id="noteTitle" type="text" placeholder="Jegyzet címe" required>
+        <input id="noteLink" type="url" placeholder="Fájl link (pl. Google Drive vagy PDF URL)">
+        <button type="submit">Feltöltés</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Jegyzet lista</h2>
+      <input id="searchInput" type="search" placeholder="Keresés cím szerint" class="fullwidth">
+      <ul id="allNotes" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+  <script src="js/chart.js"></script>
+</body>
+</html>

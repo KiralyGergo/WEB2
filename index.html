@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Egyetemi Jegyzet- és Eseménykezelő</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- FullCalendar CSS -->
+<link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.css" rel="stylesheet">
+
+<!-- Chart.js (ha kell statisztikához) -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>if (localStorage.getItem('loggedIn') !== 'true') {
+      window.location.href = 'profil.html';
+    }
+</script>
+</head>
+<body>
+  
+  <header class="site-header">
+    <h1>Egyetemi Jegyzet- & Eseménykezelő</h1>
+    <nav>
+      <a href="index.html">Főoldal</a>
+      <a href="jegyzetek.html">Jegyzetek</a>
+      <a href="esemenyek.html">Események</a>
+      <a href="profil.html">Profil</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Legújabb jegyzetek</h2>
+      <ul id="jegyzetLista" class="list"></ul>
+      <p class="muted">Nyisd meg a <strong>Jegyzetek</strong> oldalt új feltöltésekhez.</p>
+    </section>
+
+    <section class="card">
+      <h2>Heti feltöltések</h2>
+      <canvas id="jegyzetChart" aria-label="jegyzet statisztika" role="img"></canvas>
+    </section>
+  </main>
+
+  <!-- FullCalendar JS -->
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.js"></script>
+
+<!-- Saját scriptjeid -->
+<script src="js/script.js"></script>
+<script src="js/chart.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profil - Bejelentkezés</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <h1>Profil</h1>
+    <nav>
+        <a href="index.html">Főoldal</a>
+        <a href="jegyzetek.html">Jegyzetek</a>
+        <a href="esemenyek.html">Események</a>
+        <a href="profil.html">Profil</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="card login-card">
+    <h2>Bejelentkezés</h2>
+    <form id="loginForm">
+        <input type="text" id="username" placeholder="Felhasználónév" required>
+        <input type="password" id="password" placeholder="Jelszó" required>
+        <button type="submit">Bejelentkezés</button>
+    </form>
+    <p id="errorMsg" style="color:red;"></p>
+    </section>
+</main>
+
+<script src="js/login.js"></script>
+</body>
+</html>
